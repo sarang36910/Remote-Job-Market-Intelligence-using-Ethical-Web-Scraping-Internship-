@@ -42,13 +42,13 @@ This step involved analyzing the Remote OK website to understand how job data is
 
 ## **2. Web Scraping Implementation** ##
 
-Handled by: Ansari and Rahul
+Handled by: Ansari,Rahul,Sarang
 
 Based on the website analysis, Selenium was used to implement ethical web scraping. Controlled scrolling was applied to load job listings dynamically without overwhelming the server. Relevant job details such as job title, company, location, skills, job type, date posted, and job URL were extracted. The collected data was stored locally in a raw CSV file for further processing, strictly following ethical scraping guidelines.
 
 ## **3. Data Cleaning and Preprocessing** ##
 
-Handled by: Tejas
+Handled by: Tejas,Sarang
 
 The raw scraped dataset contained duplicates, missing values, and inconsistent text formats. This step focused on cleaning the data by removing duplicate entries, handling missing or invalid values, and normalizing text fields such as skills, job titles, and locations. The cleaned dataset was structured into a consistent and analysis-ready format and saved separately for downstream analysis.
 
